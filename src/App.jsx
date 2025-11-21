@@ -8,9 +8,9 @@ function App() {
     return (
         <div>
             <h1>Engineering College React Demo</h1>
-            <Welcome name="Aida"/>
-            <Welcome name="Nurlan"/>
-            <Welcome name="Dastan"/>
+            <Welcome name="Elima"/>
+            <Welcome name="Aigerim"/>
+            <Welcome name="Nurkamila"/>
         </div>
     );
 }
